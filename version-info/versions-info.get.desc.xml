@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<webscript>
+  <shortname>Version entries by uuid</shortname>
+  <description>Returns version metadata list for a node uuid || curl -u "admin:admin" "http://localhost:8080/alfresco/s/custom/js/versions-info/851186e4-0148-46f7-9186-e40148e6f745</description>
+  <url>/custom/js/versions-info/{uuid}</url>
+  <authentication>admin</authentication>
+  <format default="json">argument</format>
+  <family>Custom Content Tools</family>
+</webscript>

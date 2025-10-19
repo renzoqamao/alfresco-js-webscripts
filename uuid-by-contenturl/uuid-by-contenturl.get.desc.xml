@@ -1,0 +1,8 @@
+<webscript>
+  <shortname>uuid-by-contenturl</shortname>
+  <description>Reverse lookup by contentUrl suffix (UUID.bin)  || curl -u "admin:admin" "http://localhost:8080/alfresco/s/custom/js/uuid-by-contenturl?file=cdaace56-2d03-48eb-aace-562d0378eb1a" </description>
+  <url>/custom/js/uuid-by-contenturl</url>
+  <format default="json">argument</format>
+  <authentication>admin</authentication>
+  <family>Custom Content Tools</family>
+</webscript>

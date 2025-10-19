@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<webscript>
+  <shortname>Get contentUrl by uuid</shortname>
+  <description>Returns contentUrl by uuid || curl -u "admin:admin" "http://localhost:8080/alfresco/s/custom/js/content-url/1a0b110f-1e09-4ca2-b367-fe25e4964a4e</description>
+  <url>/custom/js/content-url/{uuid}</url>
+  <authentication>admin</authentication>
+  <format default="json">argument</format>
+  <family>Custom Content Tools</family>
+</webscript>
